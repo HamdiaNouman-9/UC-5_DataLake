@@ -1,0 +1,21 @@
+# environment variables
+.env
+.env.example
+
+# credentials
+gdrive_credentials.json
+gdrive_token.json
+
+# python cache
+__pycache__/
+*.pyc
+
+# downloads / generated files
+downloads/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
